@@ -1,4 +1,4 @@
-##Sampling Growth Curves and Growth Rate Distributions 
+###Sampling Growth Curves and Growth Rate Distributions 
 
 In order to simulate population growth, as it is usually observed, from the single cell lineages in the data 20% of the data for each strain was sampled and a log-linear, exponential growth model was fit for each lineages in R. The obtained growth rate parameters (equal to the slope of a log-linear fit) were used to simulate forward cell lineage growth (t=seq(0,35,0.5)), again using the exponential model N(t)=N0*exp(rt), where N0=1. Cell counts for each lineage at time t were summed up, providing a population cell count for each time point, such that P(t)=\sum^{N}\_{i=1}exp(r\_{i}t). 
 Log-linear parameter estimates were then obtained from the simulated population growth curve and compared to the single growth rate distribution.  The image below displays 20 of such simulated population observations plotted alongside each other; all 20 iterations sampled from the HIS3 strain of the Lawless data set (N=556). 

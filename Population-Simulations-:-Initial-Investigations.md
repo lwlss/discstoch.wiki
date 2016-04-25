@@ -32,6 +32,6 @@ Evidently, the above analyses are heavily based on these assumptions and will re
 
 Displayed below are example growth curves which have been pulled from each of the three data sets. 
 
-<img src="http://www.mediafire.com/convkey/ed6b/4lj4bjj95x71s216g.jpg" width="200">  <img src="http://www.mediafire.com/convkey/31cc/1paiiizaa2w94p96g.jpg" width="200">  <img src="http://www.mediafire.com/convkey/09cc/29w5ct51j2xz5rf6g.jpg" width="200">
+<img src="http://www.mediafire.com/convkey/ed6b/4lj4bjj95x71s216g.jpg" width="220">  <img src="http://www.mediafire.com/convkey/31cc/1paiiizaa2w94p96g.jpg" width="220">  <img src="http://www.mediafire.com/convkey/09cc/29w5ct51j2xz5rf6g.jpg" width="220">
 
 As can be seen, the single lineage growth curves extracted of that various strains of the three data sets exhibit great intrinsic heterogeneity. This strongly suggests the use of a stochastic model. This brings into question the use of deterministic modelling. The non-linearity of the plotted area on the log scale, is highlighted by the residuals (*obtain some numbers here*) obtained from the exponential model, suggesting it to be a poor fit. Using stochastic modelling will account for intrinsic heterogeneities of single cell lineages and may thus be able to help reduce the apparent heterogeneity at the population level. Will a lag phase still be evident at the population level when considering a stochastic model? *... Next steps... (wiki update soon to follow).*

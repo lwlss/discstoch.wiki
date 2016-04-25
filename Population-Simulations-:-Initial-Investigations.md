@@ -27,7 +27,7 @@ Evidently, the above analyses are heavily based on these assumptions and will re
 
 - Sampling from the tail distribution only and seeing whether the population observations can be matched with those of single lineages. 
 - Analysing the mean residual fit of the exponential model; conduct some measure for goodness of fit
-- Rather than fitting an exponential model to the population level observation, a piece-wise linear regression will be done in order to account for the lag phase; by doing so the length of the lag phase (i.e. the onset of exponential growth) will be able to be determined 
+- Rather than fitting an exponential model to the population level observation, fit a piece-wise linear regression in order to account for the lag phase; by doing so the length of the lag phase can be determined 
 - Bayesian parameter inference to account of uncertainty 
 
 Displayed below are example growth curves which have been pulled from each of the three data sets. 

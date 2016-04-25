@@ -5,7 +5,10 @@
 3. High-throughput microscopy assay data by [Ziv et al. 2013] (http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3840306/).
 
 
-##Types of Data 
+
+
+
+####Types of Data 
 
 ####Lawless Data (6321x35)
 

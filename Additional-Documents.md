@@ -1,0 +1,2 @@
+- [Project Proposal] (http://www.mediafire.com/download/o69i9zanmd52shn/HelenaHerrmann_ProjectProposal.pdf) 
+- [Project Proposal Presentation] (http://www.mediafire.com/download/id02sgstn9m29gi/HelenaHerrmann_ProjectPresentation.pdf) 

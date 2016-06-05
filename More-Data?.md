@@ -14,7 +14,7 @@
 <img src="https://www.mediafire.com/convkey/34a2/g02fgywr73706p86g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/63c3/yyu6qzf1soy58z96g.jpg" width="300"> 
 <img src="https://www.mediafire.com/convkey/a134/7dbk2k0p2p2rbx06g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/f5de/cfj0j0c0j0qrbcw6g.jpg" width="300"> 
 
-####Why capturing non-diving cells is important:
+####Why capturing non-dividing cells is important:
 
 - The above growth rate distributions shows that non-dividing cells make up a significant percentage of the population; discarding them does not give holistic population data. 
  

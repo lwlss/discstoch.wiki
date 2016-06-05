@@ -1,0 +1,41 @@
+####Why getting more experimental data will be useful:
+
+- Current growth curves drift in an out of focus which gives inaccurate area estimates (e.g. very stochastic behaviour and non-dividing cells with a negative growth rate).
+
+<img src="https://www.mediafire.com/convkey/7aed/9fe2189c4ct2azd6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/156e/n60i43t1gc3gzmc6g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/d1af/wb2dvacwy231pf26g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/1a22/51eu0138jvpnc3g6g.jpg" width="300"> 
+
+- Because the focus of my analyses lies on single lineage growth rates as compared to population growth rates high confidence in each individual growth curve is important. 
+
+- The aim of my project ties in neatly with the recent trend in microbiology to emphasize heterogeneities among isogenic microbial populations. I want to highlight how population-level interpretations about cell growth can differ from those made at the single lineage level and how population-level observations are unable to capture the existing variation at the single lineage-level. It is thus critical that the data of single lineages on which I will base my analyses is as accurate as possible. 
+
+- Fast-growing strains merge quickly with other clonal colonies. The current image analysis excludes all merged colonies as the focus lies on single clonal lineages. This means that unless we will only use very early time points of the experiment there is a bias against fast-growing strains. For example, the first two distributions are when setting the final time point at 10h, whereas the two distributions shown below are for when the final time point is set at 6h.
+
+<img src="https://www.mediafire.com/convkey/34a2/g02fgywr73706p86g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/63c3/yyu6qzf1soy58z96g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/a134/7dbk2k0p2p2rbx06g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/f5de/cfj0j0c0j0qrbcw6g.jpg" width="300"> 
+
+####Why capturing non-diving cells is important:
+
+- The above growth rate distributions shows that non-dividing cells make up a significant percentage of the population; discarding them does not give holistic population data. 
+ 
+- The number of cells that don't divide are an integral part of a strain's phenotype. 
+
+- The image analysis software was rewritten in order to distinguish single cells from pieces of dirt. Only circular blobs on the agar plates are selected, this excludes dirt on the slide but retains individual cells:
+
+######Example images of non-dividing cells which do pass the criteria set in the image analysis:
+
+<img src="https://www.mediafire.com/convkey/e48f/a5wqjdfwa3v6to36g.jpg" width="210">  <img src="https://www.mediafire.com/convkey/095e/5hfuwtkb4nrunwq6g.jpg" width="250"> <img src="https://www.mediafire.com/convkey/1a90/t2rnobxhrxo20vl6g.jpg" width="225"> 
+
+######Example images of pieces of dirt which **do not** pass the criteria set in the image analysis:
+
+<img src="https://www.mediafire.com/convkey/fd39/23mc10c46rdhqsc6g.jpg" width="270">  <img src="https://www.mediafire.com/convkey/3add/7qwobf2wxkourwx6g.jpg" width="120"> <img src="https://www.mediafire.com/convkey/634f/92qoh4s98sepvi56g.jpg" width="230"> 
+
+####What kind of data:
+
+- Looking for an experimental design that matches the current data so that the new data can be compared to the current data.
+
+- Current data consists of cell growth over 10h with an image taken every 15min. 
+
+- In order to get time courses of similar length, the experiment should, ideally, be automated. 
+
+- In order to be able to capture fast-growing strains over a relatively long time, cells should be inoculated at a lower density than in the current experiment. Thus clonal colonies will take longer to merge and more data for individual lineages will be available over a longer time course. 

@@ -11,8 +11,8 @@
 
 - Fast-growing strains merge quickly with other clonal colonies. The current image analysis excludes all merged colonies as the focus lies on single clonal lineages. This means that unless we will only use very early time points of the experiment there is a bias against fast-growing strains. For example, the first two distributions are when setting the final time point at 10h, whereas the two distributions shown below are for when the final time point is set at 6h.
 
-<img src="https://www.mediafire.com/convkey/34a2/g02fgywr73706p86g.jpg" width="400">  <img src="https://www.mediafire.com/convkey/63c3/yyu6qzf1soy58z96g.jpg" width="400"> 
-<img src="https://www.mediafire.com/convkey/a134/7dbk2k0p2p2rbx06g.jpg" width="400">  <img src="https://www.mediafire.com/convkey/f5de/cfj0j0c0j0qrbcw6g.jpg" width="400"> 
+<img src="https://www.mediafire.com/convkey/34a2/g02fgywr73706p86g.jpg" width="350">  <img src="https://www.mediafire.com/convkey/63c3/yyu6qzf1soy58z96g.jpg" width="350"> 
+<img src="https://www.mediafire.com/convkey/a134/7dbk2k0p2p2rbx06g.jpg" width="350">  <img src="https://www.mediafire.com/convkey/f5de/cfj0j0c0j0qrbcw6g.jpg" width="350"> 
 
 ####Why capturing non-dividing cells is important:
 

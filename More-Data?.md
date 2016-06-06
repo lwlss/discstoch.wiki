@@ -11,8 +11,8 @@
 
 - Fast-growing strains merge quickly with other clonal colonies. The current image analysis excludes all merged colonies as the focus lies on single clonal lineages. This means that unless we will only use very early time points of the experiment there is a bias against fast-growing strains. For example, the first two distributions are when setting the final time point at 10h, whereas the two distributions shown below are for when the final time point is set at 6h.
 
-<img src="https://www.mediafire.com/convkey/5993/3eohn1kaa3ytugc6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/53ad/t2e9dk071pr8ckt6g.jpg" width="300">  
-<img src="https://www.mediafire.com/convkey/0c27/s2q5h89xom548j96g.jpg" width="300"> <img src="https://www.mediafire.com/convkey/34bc/gzvkh1d1aczxph06g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/6ba7/2tzv5iax1nj1z946g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/5019/lkmcvll3dahtmlg6g.jpg" width="300">  
+<img src="https://www.mediafire.com/convkey/aaf9/ov0w8gxld7kbtd96g.jpg" width="300"> <img src="https://www.mediafire.com/convkey/a222/6t646mg43c972qw6g.jpg" width="300"> 
 
 - Early time points are the most noisy for most growth curves (see examples below). Setting the time cut-off too early may thus decrease the quality in the data and confidence in the results. Noise at early time points is something that could be improved by better optics and focus in a subsequent experiment. 
 

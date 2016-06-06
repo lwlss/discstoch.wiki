@@ -14,6 +14,10 @@
 <img src="https://www.mediafire.com/convkey/5993/3eohn1kaa3ytugc6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/53ad/t2e9dk071pr8ckt6g.jpg" width="300">  
 <img src="https://www.mediafire.com/convkey/0c27/s2q5h89xom548j96g.jpg" width="300"> <img src="https://www.mediafire.com/convkey/34bc/gzvkh1d1aczxph06g.jpg" width="300"> 
 
+- Early time points are the most noisy for most growth curves (see examples below). Setting the time cut-off too early may thus decrease the quality in the data and confidence in the results. Noise at early time points is something that could be improved by better optics and focus in a subsequent experiment. 
+
+<img src="https://www.mediafire.com/convkey/1c62/wcbgehg58t1aq066g.jpg" width="300"> <img src="https://www.mediafire.com/convkey/3952/utrc8vt0aza90bc6g.jpg" width="300"> 
+
 ####Why capturing non-dividing cells is important:
 
 - The above growth rate distributions shows that non-dividing cells make up a significant percentage of the population; discarding them does not give holistic population data. 

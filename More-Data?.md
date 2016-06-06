@@ -7,7 +7,7 @@
 
 - Because the focus of my analyses lies on single lineage growth rates as compared to population growth rates high confidence in each individual growth curve is important. 
 
-- The aim of my project ties in neatly with the recent trend in microbiology to emphasize heterogeneities among isogenic microbial populations. I want to highlight how population-level interpretations about cell growth can differ from those made at the single lineage level and how population-level observations are unable to capture the existing variation at the single lineage-level. It is thus critical that the data of single lineages on which I will base my analyses is as accurate as possible. 
+- The aim of my project ties in neatly with, for example, the current trend to emphasize heterogeneities in cells forming tumours during cancer progression. I want to highlight how population-level interpretations about cell growth can differ from those made at the single lineage level and how population-level observations are unable to capture the existing variation at the single lineage-level. It is thus critical that the data of single lineages on which I will base my analyses is as accurate as possible. 
 
 - Fast-growing strains merge quickly with other clonal colonies. The current image analysis excludes all merged colonies as the focus lies on single clonal lineages. This means that unless we will only use very early time points of the experiment there is a bias against fast-growing strains. For example, the first two distributions are when setting the final time point at 10h, whereas the two distributions shown below are for when the final time point is set at 6h.
 

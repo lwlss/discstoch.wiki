@@ -43,3 +43,17 @@
 - In order to get time courses of similar length, the experiment should, ideally, be automated. 
 
 - In order to be able to capture fast-growing strains over a relatively long time, cells should be inoculated at a lower density than in the current experiment. Thus clonal colonies will take longer to merge and more data for individual lineages will be available over a longer time course. 
+
+####Spiky Behaviour in Growth Curves
+
+The fact that growth curves show more noise at early time points may be due to 
+- the image analysis not being able to capture the area as precisely for very small blobs
+- early adjustments of the cells to the new environment which results in a non-constant growth rate in the beginning
+
+In order to check whether any fluctuating behaviour can be observed in the area calculations, time courses of the actual filled contours from which the area is calculated are printed. Noise resulting in fluctuating behaviour can be found in these images, however, they cannot be specifically attributed to early time points. A few examples are shown below. 
+
+<img src="https://www.mediafire.com/convkey/c893/sxfotgsbmjtkrts6g.jpg" width="200">  <img src="https://www.mediafire.com/convkey/ebb7/40oi75z4qwep1bl6g.jpg" width="160"> <img src="https://www.mediafire.com/convkey/171e/ocygnbb2yafapo86g.jpg" width="200"> 
+
+And the corresponding growth curves:
+
+<img src="https://www.mediafire.com/convkey/d185/klmboqjaobhuubm6g.jpg" width="200">  <img src="https://www.mediafire.com/convkey/e12c/b68z5hf85bg64g66g.jpg" width="200"> <img src="https://www.mediafire.com/convkey/110c/447ubo7bsvfu7836g.jpg" width="200"> 

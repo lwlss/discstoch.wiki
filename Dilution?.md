@@ -4,8 +4,8 @@ As previously mentioned in the *More Data?* post many blobs merge during the tim
 
 Indeed the right hand tail of the growth rate distribution lengthened. Also, the number of growth curves retained roughly doubles as many blobs merge. Note, here all growth rates less than zero were set equal to zero. 
 
-<img src="https://www.mediafire.com/convkey/5d60/3ti0i1lt75i592q6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/2ddf/5c8x6pr1l2mybq06g.jpg" width="300">  
-<img src="https://www.mediafire.com/convkey/0cc2/cpb8q45a52ego8d6g.jpg" width="300"> <img src="https://www.mediafire.com/convkey/fefc/wbzueb7rphrxb916g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/a1ae/ifj7rknaa4kk26w6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/32fa/l8o4t2j1ue1xopx6g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/340a/321o3r8n1j6vjxa6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/18ac/c9z9u93upgrt3636g.jpg" width="300"> 
 
 In order to highlight the range of growth curves captured for a 6h time course, below are the two growth curves for the fastest lineages for each strain over the two time courses. 10h time courses are displayed on the left; 6h time courses are displayed on the right. HIS3 on the top and HTZ1 on the bottom.
 
@@ -23,8 +23,8 @@ Below is a brief re-run of some of the analyses in order to see the effect of in
 
 Population Simulations for 10h are displayed on the left; population simulations for 6h are displayed on the right. 
 
-<img src="https://www.mediafire.com/convkey/ffc9/ssmk464w37thra06g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/8edc/kliek0ycrs4ygu46g.jpg" width="300"> 
-<img src="https://www.mediafire.com/convkey/120a/3o7iy5kevo7k2vv6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/9bad/azoqg5uabcql5fm6g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/949d/5987f4zkkr020of6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/0c42/fakw04yan3he04p6g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/ccf6/e6a3mba3bqekb0e6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/b3fa/7ytbtzo5biw3e2y6g.jpg" width="300"> 
 
 As can be seen above, the presence of the very fast growing lineages greatly affects the variability of the population simulations. Also the apparent "lag phase" returns which translates into the time it takes for the fast-growing strains (if sampled) to dominated the population. 
 

@@ -67,6 +67,6 @@ Blobs merge as early as 3 time points, however it is assumed that most time blob
 
 The fact that the fastest growing strains found for time courses shorter than 20 time points almost all correspond to the exact same blob (whose growth rates is seemingly increasing to due the increasing noise at early time points), further confirms this time course length to be a well-chosen length for this data set.
 
-Notably for very low time courses the number of growth curves begins to increase again in a greater step size, however the confidence in the data also decreases significantly. Short time courses contain much noise which may distort the calculation of the growth rate. As shown in the chart, the quality of the growth curves of the fastest growing strains decreases as the time course length decreases. The shorter the time course the greater the noise. 
+Notably, for very low time courses the number of growth curves begins to increase again in a greater step size, however the confidence in the data also decreases significantly. Short time courses contain much noise which may distort the calculation of the growth rate. As shown in the chart, the quality of the growth curves of the fastest growing strains decreases as the time course length decreases. The shorter the time course the greater the noise. 
 
 Optimal time course length is thus, until experiments with a higher dilution are conducted, set to 20 time points (i.e. 5.96h). 

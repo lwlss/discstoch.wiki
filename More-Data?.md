@@ -57,3 +57,26 @@ In order to check whether any fluctuating behaviour can be observed in the area 
 And the corresponding growth curves:
 
 <img src="https://www.mediafire.com/convkey/d185/klmboqjaobhuubm6g.jpg" width="200">  <img src="https://www.mediafire.com/convkey/e12c/b68z5hf85bg64g66g.jpg" width="200"> <img src="https://www.mediafire.com/convkey/110c/447ubo7bsvfu7836g.jpg" width="200"> 
+
+####Patterns in Growth Curve Quality 
+
+In order to be able to improve future experiments, issues in the current experiment need to be identified. It is suspected that cell drifting in and out of focus which causes noise in the form of spiky behaviour in the growth curves (examples are shown at the top of the page). Focusing issues may be the result of an uneven agar surface. An additional source of error may arise from dirt on the slide which interfere with cell growth. 
+
+Focusing issues should result in a spatial correlation of noisy and well-behaved growth curves. Each blob in the final image of the time course was thus colour-coded according to the range of its studentized residuals, where red displays a very wide range and yellow a very narrow range.
+ 
+Out of curiosity, the centre of the coloured blobs was shaded according the the growth rate of the colony, such that colonies with a fast growth rate have a white centre and those with do not grow at all have a black centre. Links below the images allow for a download of each image to be accessed in order to be able to zoom in into specific pins of the plate. 
+
+The data for both plates is based on a time course of 10h. The above image displays all growth curves without any filter whereas the below image displays all growth curves which have passed the image analysis checks for valid growth curves (see Post 6). 
+
+*It is important to note that because the unfiltered data contains much more noise the colour range for the residuals corresponds to the log scale of the residuals whereas those for the filtered data are on the original scale.*
+
+<img src="https://www.mediafire.com/convkey/cb47/r4h3pq1681gcpzy6g.jpg " width="800"> 
+
+[Image link](https://www.mediafire.com/convkey/c58c/p7t04tfbp9jh7kt6g.jpg) 
+
+<img src="https://www.mediafire.com/convkey/c58c/p7t04tfbp9jh7kt6g.jpg" width="800"> 
+
+[Image link](http://www.mediafire.com/view/p7t04tfbp9jh7kt/ResRateColMap_Filtered_Norm_35.png)
+
+Although no drastic pattern is immediately apparent, it is evident that the centre-left and the top-right of the first image contain the most red (i.e. badly-behaved) growth curves. These growth curves are in accordance with the fact that the centre-left and top right of the bottom images contain the least growth curves. 
+

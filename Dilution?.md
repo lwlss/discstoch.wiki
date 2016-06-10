@@ -1,4 +1,4 @@
-####Time Course Length 
+##Time Course Length 
 
 As previously mentioned in the *More Data?* post many blobs merge during the time course and are discarded in the image analysis as we are interested in clonal colonies starting from a single cell. This generates a possible bias against fast-growing lineages as these are more likely to merge with other colonies. Thus, the final time point for the analysed time course was thus reduced from 10h to 6h in order to retain more growth curves and to see whether more fast growing strains would be retained. 
 
@@ -60,3 +60,13 @@ For now the time course length will be manually decreased to see at which length
 | 15 (4.37h) | 2150 (969,1181) | 0.64 | HIS3, R04C04, HIS3_2, 63 | 13.5  16.0  13.0  27.0  18.0  22.5  16.5  65.0  58.5 230.5  87.0  29.0 241.0 235.0 114.5 |
 | 12 (3.43) | 2331 (1043,1288) | 0.79 | HIS3, R10C07, HIS3_5, 28 | 9.0   9.5  11.5  14.0  53.0  53.0  45.0  60.5 143.5  52.5 150.5  80.5 |
 | 10 (2.81) | 2442 (1092,1350) | 0.81 | HIS3, R04C04, HIS3_2, 65 | 13.5  16.0  13.0  27.0  18.0  22.5  16.5  65.0  58.5 243.5 |
+
+####Conclusion
+
+Blobs merge as early as 3 time points, however it is assumed that most time blob will which merge will do so later in the time course as increasing colony size increases the changes of merging with another colonies. Thus the optimal time course length will occur when the total number of growth curves stop increasing significantly when shortening the time course length. As shown in the table below, this occurs at time point 20 after 5.96 hours. 
+
+The fact that the fastest growing strains found for time courses shorter than 20 time points almost all correspond to the exact same blob (whose growth rates is seemingly increasing to due the increasing noise at early time points), further confirms this time course length to be a well-chosen length for this data set.
+
+Notably for very low time courses the number of growth curves begins to increase again in a greater step size, however the confidence in the data also decreases significantly. Short time courses contain much noise which may distort the calculation of the growth rate. As shown in the chart, the quality of the growth curves of the fastest growing strains decreases as the time course length decreases. The shorter the time course the greater the noise. 
+
+Optimal time course length is thus, until experiments with a higher dilution are conducted, set to 20 time points (i.e. 5.96h). 

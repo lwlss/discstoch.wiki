@@ -65,7 +65,7 @@ For now the time course length will be manually decreased to see at which length
 
 Blobs merge as early as 3 time points, however it is assumed that most time blob will which merge will do so later in the time course as increasing colony size increases the changes of merging with another colonies. Thus the optimal time course length will occur when the total number of growth curves stop increasing significantly when shortening the time course length. As shown in the table below, this occurs at time point 20 after 5.96 hours. 
 
-The fact that the fastest growing strains found for time courses shorter than 20 time points almost all correspond to the exact same blob (whose growth rates is seemingly increasing to due the increasing noise at early time points), further confirms this time course length to be a well-chosen length for this data set.
+The fact that the fastest growing strains found for time courses shorter than 20 time points almost all correspond to the exact same blob which is already present at time point 20 (and whose growth rates is seemingly increasing to due the increasing noise at early time points), further confirms this time course length to be a well-chosen length for this data set.
 
 Notably, for very low time courses the number of growth curves begins to increase again in a greater step size, however the confidence in the data also decreases significantly. Short time courses contain much noise which may distort the calculation of the growth rate. As shown in the chart, the quality of the growth curves of the fastest growing strains decreases as the time course length decreases. The shorter the time course the greater the noise. 
 

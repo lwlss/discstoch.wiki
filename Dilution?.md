@@ -23,8 +23,8 @@ Below is a brief re-run of some of the analyses in order to see the effect of in
 
 Population Simulations for 10h are displayed on the left; population simulations for 6h are displayed on the right. 
 
-<img src="https://www.mediafire.com/convkey/949d/5987f4zkkr020of6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/0c42/fakw04yan3he04p6g.jpg" width="300"> 
-<img src="https://www.mediafire.com/convkey/ccf6/e6a3mba3bqekb0e6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/b3fa/7ytbtzo5biw3e2y6g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/f8d9/5987f4zkkr020of6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/07e2/fakw04yan3he04p6g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/24c5/e6a3mba3bqekb0e6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/01a4/qnx25zct5iiov5f6g.jpg" width="300"> 
 
 As can be seen above, the presence of the very fast growing lineages greatly affects the variability of the population simulations. Also the apparent "lag phase" returns which translates into the time it takes for the fast-growing strains (if sampled) to dominated the population. 
 

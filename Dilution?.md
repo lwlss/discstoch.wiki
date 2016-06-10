@@ -48,3 +48,13 @@ In order to avoid biases and to be able to capture fast growing strains, the abo
 <img src="https://www.mediafire.com/convkey/aeba/6k9f3dilgkbqtxc6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/463c/26ft2hxpacazcjm6g.jpg" width="300">  
 
 For now the time course length will be manually decreased to see at which length the number of obtained growth curves no longer increases (this is presumed to be the point before which none of the blobs have merged). Should this point result in a reasonable time course length the data is validated, otherwise further experiments with a higher dilution may seem sensible in order to obtain accurate time courses of reasonable length.
+
+##The Effect of Time Course Length
+| Time Course Length | No. of Growth Curves (HIS3, HTZ1) | Obs. Max Rate | Fastest Blob (Strain, Folder, Identifier, Blob Number) | Fastest Growth Curve |
+| ------------------ | --------------------------------- | ------------- | ------------ | -------------------- |
+| 35 (10.68h) | 868 (321,547) | 0.33 | HIS3, R07C03, HIS3_4, 50 | 9.0   9.0  22.5  18.0  23.5  35.0  41.0  65.0  72.5  50.0  56.0  92.0  74.0  82.0  60.0  95.5  91.0  93.5  98.0 139.0 160.5 157.5 182.0 177.5 208.0 218.5 240.0 268.5 299.5 378.0 466.5 492.0 518.5 556.0 623.0 |
+| 25 (7.52h) | 1704 (955,749) | 0.43 | HIS3, R04C04, HIS3_2, 71 |13.5  16.0  13.0  27.0  18.0  22.5  16.5  65.0  58.5 230.5  87.0  29.0 241.0 235.0 114.5 239.5 117.5 330.0 210.5 144.0 352.0 121.5 361.0 141.5 351.5 |
+| 20 (5.94) | 1946 (904,1042) | 0.53 | HIS3, R04C04, HIS3_2, 61 |14.5  75.0  17.0 175.0  19.5  21.5  21.5 129.0 276.0 112.0 155.5 156.5 312.5 246.0 257.5 382.5 368.5 398.0 412.0 382.5 |
+| 15 (4.37h) | 2150 (969,1181) | 0.64 | HIS3, R04C04, HIS3_2, 63 | 13.5  16.0  13.0  27.0  18.0  22.5  16.5  65.0  58.5 230.5  87.0  29.0 241.0 235.0 114.5 |
+| 12 (3.43) | 2331 (1043,1288) | 0.79 | HIS3, R10C07, HIS3_5, 28 | 9.0   9.5  11.5  14.0  53.0  53.0  45.0  60.5 143.5  52.5 150.5  80.5 |
+| 10 (2.81) | 2442 (1092,1350) | 0.81 | HIS3, R04C04, HIS3_2, 65 | 13.5  16.0  13.0  27.0  18.0  22.5  16.5  65.0  58.5 243.5 |

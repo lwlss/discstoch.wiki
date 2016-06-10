@@ -80,3 +80,4 @@ The data for both plates is based on a time course of 10h. The above image displ
 
 Although no drastic pattern is immediately apparent, it is evident that the centre-left and the top-right of the first image contain the most red (i.e. badly-behaved) growth curves. These growth curves are in accordance with the fact that the centre-left and top right of the bottom images contain the least growth curves. 
 
+It is also interesting to note that, as can be observed in the second image fast growing lineages are often near other fast growing lineages, whereas slow growing lineages also form loosely distributed clusters. This may be correlated to the nutrient availability on the plate. 

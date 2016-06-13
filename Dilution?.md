@@ -12,12 +12,12 @@ In order to highlight the range of growth curves captured for a 6h time course, 
 <img src="https://www.mediafire.com/convkey/400c/hkyf7047uumzqcb6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/eee2/7d8693nm7s7b5qv6g.jpg" width="300">  
 <img src="https://www.mediafire.com/convkey/f2c3/enm2ld68qgit9wb6g.jpg" width="300"> <img src="https://www.mediafire.com/convkey/2d09/p81r9rlbwdbyma06g.jpg" width="300"> 
 
-FishPlots below visualize clonal growth rate heterogeneity when sampling a population of 10 from each strain. 8 lineages where sampled randomly whereas at least one lineage was sampled from the 3 fastest growth rates and at least one lineage was samples from non-dividing lineages. Again, 10h time courses are displayed on the left; 6h time courses are displayed on the right. 
+FishPlots below visualize clonal growth rate heterogeneity when sampling 10 growth rates and simulating a 2 day time course for each strain. 8 lineages where sampled randomly + the fast strain and at least one strain of growth 0 were also included. Again, 10h time courses are displayed on the left; 6h time courses are displayed on the right. 
 
-<img src="https://www.mediafire.com/convkey/9360/7fmg4inp5y0b3n36g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/5bce/09bylc295rtjoet6g.jpg" width="300">  
-<img src="https://www.mediafire.com/convkey/e55b/37ka4bgj836fbjf6g.jpg" width="300"> <img src="https://www.mediafire.com/convkey/0d7b/qrkt6a558c368036g.jpg" width="300"> 
+<img src="https://www.mediafire.com/convkey/3fb7/u7da5oha2q25w6k6g.jpg" width="300">  <img src="https://www.mediafire.com/convkey/5f1b/drpy1t9zq9dia9l6g.jpg" width="300">  
+<img src="https://www.mediafire.com/convkey/ed7b/zf1p4k9fbvqzrl26g.jpg" width="300"> <img src="https://www.mediafire.com/convkey/0d35/y5p44jw3duwhczm6g.jpg" width="300"> 
 
-The above images show how there is a greater growth rate heterogeneity in the 6h time courses than in the 10h time courses. 
+All four plots clearly highlight how when looking at population growth curves, these are heavily dominated by the fastest growing strain. The above images further show how the presence of the faster growth rates in the population simulations associated with shorter time course dominate the population even more. 
 
 Below is a brief re-run of some of the analyses in order to see the effect of increasing growth curves and the drastic influence of the very fast growing strains on population estimates. 
 
